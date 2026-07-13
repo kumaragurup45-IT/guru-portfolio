@@ -24,6 +24,7 @@ export const Hero = () => {
         SPLAT_RADIUS={0.24}
         SPLAT_FORCE={7200}
         COLOR_UPDATE_SPEED={10}
+        COLOR_INTENSITY={0.28}
         RAINBOW_MODE
       />
 

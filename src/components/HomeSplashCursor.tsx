@@ -24,6 +24,7 @@ interface SplashCursorProps {
   TRANSPARENT?: boolean;
   RAINBOW_MODE?: boolean;
   COLOR?: string;
+  COLOR_INTENSITY?: number;
 }
 
 interface Pointer {
@@ -70,7 +71,8 @@ export default function SplashCursor({
   BACK_COLOR = { r: 0.5, g: 0, b: 0 },
   TRANSPARENT = true,
   RAINBOW_MODE = true,
-  COLOR = '#ff0000'
+  COLOR = '#ff0000',
+  COLOR_INTENSITY = 0.15
 }: SplashCursorProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -97,7 +99,8 @@ export default function SplashCursor({
       BACK_COLOR,
       TRANSPARENT,
       RAINBOW_MODE,
-      COLOR
+      COLOR,
+      COLOR_INTENSITY
     };
 
     const { gl, ext } = getWebGLContext(canvas);
@@ -1145,7 +1148,7 @@ export default function SplashCursor({
       const r = parseInt(val.slice(0, 2), 16) / 255;
       const g = parseInt(val.slice(2, 4), 16) / 255;
       const b = parseInt(val.slice(4, 6), 16) / 255;
-      return { r: r * 0.15, g: g * 0.15, b: b * 0.15 };
+      return { r: r * config.COLOR_INTENSITY, g: g * config.COLOR_INTENSITY, b: b * config.COLOR_INTENSITY };
     }
 
     function generateColor(): ColorRGB {
@@ -1153,9 +1156,9 @@ export default function SplashCursor({
         return hexToRGB(config.COLOR!);
       }
       const c = HSVtoRGB(Math.random(), 1.0, 1.0);
-      c.r *= 0.15;
-      c.g *= 0.15;
-      c.b *= 0.15;
+      c.r *= config.COLOR_INTENSITY;
+      c.g *= config.COLOR_INTENSITY;
+      c.b *= config.COLOR_INTENSITY;
       return c;
     }
 
@@ -1333,7 +1336,8 @@ export default function SplashCursor({
     BACK_COLOR,
     TRANSPARENT,
     RAINBOW_MODE,
-    COLOR
+    COLOR,
+    COLOR_INTENSITY
   ]);
 
   return (

@@ -1,9 +1,13 @@
 import React, { useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Send, Mail, Phone, MapPin, Github, Linkedin, Twitter } from 'lucide-react';
+import emailjs from '@emailjs/browser';
 
-const SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
-const TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+const EMAILJS_CONFIG = {
+  serviceId: import.meta.env.VITE_EMAILJS_SERVICE_ID || 'service_ne3h1sb',
+  templateId: import.meta.env.VITE_EMAILJS_TEMPLATE_ID || 'template_0rw23cq',
+  publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY || '_SelXtlkpdxYjqUce',
+};
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -39,7 +43,7 @@ export const Contact = () => {
       return false;
     }
 
-    if (!SERVICE_ID || !TEMPLATE_ID) {
+    if (!EMAILJS_CONFIG.serviceId || !EMAILJS_CONFIG.templateId || !EMAILJS_CONFIG.publicKey) {
       setErrorMessage('Email service is not configured. Please try again later.');
       setSuccessMessage('');
       console.error('Missing EmailJS environment variables.');
@@ -63,9 +67,12 @@ export const Contact = () => {
 
     try {
       await emailjs.sendForm(
-        import.meta.env.VITE_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+        EMAILJS_CONFIG.serviceId,
+        EMAILJS_CONFIG.templateId,
         form.current,
+        {
+          publicKey: EMAILJS_CONFIG.publicKey,
+        },
       );
 
       setSuccessMessage('Message sent successfully!');
