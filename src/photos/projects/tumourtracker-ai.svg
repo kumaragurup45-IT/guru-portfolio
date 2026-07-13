@@ -1,0 +1,95 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#091328"/>
+      <stop offset="0.55" stop-color="#06142E"/>
+      <stop offset="1" stop-color="#0B224B"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7FDBFF"/>
+      <stop offset="1" stop-color="#138CFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" rx="36" fill="url(#bg)"/>
+  <circle cx="680" cy="126" r="112" fill="#2C7CFF" fill-opacity="0.12"/>
+  <circle cx="680" cy="126" r="88" stroke="#4FA8FF" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="50" y="70" width="84" height="84" rx="18" fill="#0C1830" stroke="#4AA4FF" stroke-width="2"/>
+  <path d="M78 112C78 94.3269 92.3269 80 110 80C127.673 80 142 94.3269 142 112C142 129.673 127.673 144 110 144C92.3269 144 78 129.673 78 112Z" fill="#4AA4FF" fill-opacity="0.18"/>
+  <path d="M92 112C102 98 118 98 126 112C118 126 102 126 92 112Z" stroke="#7FDBFF" stroke-width="3"/>
+  <text x="162" y="126" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="800" font-size="56">Tumour</text>
+  <text x="404" y="126" fill="#2CA9FF" font-family="Arial, sans-serif" font-weight="800" font-size="56">Tracker</text>
+  <text x="162" y="174" fill="#93A6C5" font-family="Arial, sans-serif" font-weight="700" font-size="26" letter-spacing="8">AI DIAGNOSTICS</text>
+  <text x="48" y="324" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="800" font-size="82">AI-Powered</text>
+  <text x="48" y="414" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="800" font-size="82">Brain</text>
+  <text x="314" y="414" fill="#2CA9FF" font-family="Arial, sans-serif" font-weight="800" font-size="82">Tumour Detection</text>
+  <rect x="48" y="454" width="568" height="4" rx="2" fill="#2CA9FF"/>
+  <circle cx="620" cy="456" r="6" fill="#7FDBFF"/>
+  <text x="48" y="532" fill="#D6E0F3" font-family="Arial, sans-serif" font-weight="500" font-size="30">Advanced AI. Accurate Diagnosis. Better Outcomes.</text>
+  <text x="48" y="638" fill="#7FDBFF" font-family="Arial, sans-serif" font-weight="700" font-size="22">AI-Powered Analysis</text>
+  <text x="262" y="638" fill="#7FDBFF" font-family="Arial, sans-serif" font-weight="700" font-size="22">MRI Scan Processing</text>
+  <text x="488" y="638" fill="#7FDBFF" font-family="Arial, sans-serif" font-weight="700" font-size="22">Precise Detection</text>
+  <text x="700" y="638" fill="#7FDBFF" font-family="Arial, sans-serif" font-weight="700" font-size="22">Smart Insights</text>
+  <text x="48" y="674" fill="#E0E8F7" font-family="Arial, sans-serif" font-weight="500" font-size="18">Deep learning models</text>
+  <text x="48" y="700" fill="#E0E8F7" font-family="Arial, sans-serif" font-weight="500" font-size="18">for accurate detection</text>
+  <text x="262" y="674" fill="#E0E8F7" font-family="Arial, sans-serif" font-weight="500" font-size="18">High-resolution</text>
+  <text x="262" y="700" fill="#E0E8F7" font-family="Arial, sans-serif" font-weight="500" font-size="18">image analysis</text>
+  <text x="488" y="674" fill="#E0E8F7" font-family="Arial, sans-serif" font-weight="500" font-size="18">Detects tumour type,</text>
+  <text x="488" y="700" fill="#E0E8F7" font-family="Arial, sans-serif" font-weight="500" font-size="18">size and location</text>
+  <text x="700" y="674" fill="#E0E8F7" font-family="Arial, sans-serif" font-weight="500" font-size="18">Detailed reports with</text>
+  <text x="700" y="700" fill="#E0E8F7" font-family="Arial, sans-serif" font-weight="500" font-size="18">confidence scores</text>
+  <g transform="translate(790 170) rotate(-5)">
+    <rect x="0" y="0" width="220" height="584" rx="34" fill="#101726"/>
+    <rect x="10" y="10" width="200" height="564" rx="28" fill="#0B1324"/>
+    <text x="26" y="104" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="22">Patient Information</text>
+    <rect x="26" y="132" width="148" height="44" rx="10" fill="#111D36"/>
+    <rect x="26" y="186" width="148" height="44" rx="10" fill="#111D36"/>
+    <text x="26" y="286" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="22">MRI Scan Upload</text>
+    <rect x="26" y="310" width="148" height="182" rx="16" fill="#0D172B" stroke="#2CA9FF" stroke-dasharray="4 4"/>
+    <text x="52" y="410" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="600" font-size="18">Drop MRI scan here</text>
+    <rect x="26" y="516" width="148" height="42" rx="10" fill="#228FFF"/>
+    <text x="42" y="543" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="700" font-size="16">Start Diagnostic</text>
+  </g>
+  <g transform="translate(1008 74)">
+    <rect x="0" y="0" width="244" height="648" rx="36" fill="#101726"/>
+    <rect x="10" y="10" width="224" height="628" rx="30" fill="#0B1324"/>
+    <text x="28" y="92" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="700" font-size="22">Analysis Result</text>
+    <rect x="24" y="118" width="196" height="194" rx="18" fill="#101927" stroke="#2C3C58"/>
+    <rect x="56" y="144" width="132" height="144" rx="12" fill="#262A32"/>
+    <ellipse cx="122" cy="216" rx="56" ry="66" fill="#D7DCE5"/>
+    <circle cx="98" cy="250" r="20" fill="#4B1F23"/>
+    <rect x="86" y="178" width="76" height="28" rx="10" fill="#E63535"/>
+    <text x="96" y="198" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="700" font-size="13">TUMOUR DETECTED</text>
+    <rect x="24" y="330" width="196" height="70" rx="16" fill="#0F182B" stroke="#2A3550"/>
+    <text x="42" y="374" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="18">Meningioma</text>
+    <rect x="24" y="414" width="196" height="70" rx="16" fill="#0F182B" stroke="#2A3550"/>
+    <rect x="78" y="452" width="112" height="8" rx="4" fill="#FF4B4B"/>
+    <text x="164" y="448" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="700" font-size="18">98%</text>
+    <rect x="24" y="498" width="196" height="70" rx="16" fill="#0F182B" stroke="#2A3550"/>
+    <text x="42" y="540" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="18">4.2 cm x 3.1 cm</text>
+    <rect x="24" y="582" width="196" height="40" rx="16" fill="#0F182B" stroke="#2A3550"/>
+    <text x="42" y="608" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="16">Left Occipital Lobe</text>
+  </g>
+  <g transform="translate(1268 160) rotate(5)">
+    <rect x="0" y="0" width="210" height="520" rx="34" fill="#101726"/>
+    <rect x="10" y="10" width="190" height="500" rx="28" fill="#081224"/>
+    <circle cx="106" cy="208" r="68" stroke="#1C8FFF" stroke-width="6"/>
+    <path d="M78 208C88 194 104 194 114 208C104 222 88 222 78 208Z" stroke="#7FDBFF" stroke-width="3"/>
+    <text x="58" y="334" fill="#F1F5FF" font-family="Arial, sans-serif" font-weight="700" font-size="22">NEURAL CORE</text>
+    <text x="62" y="364" fill="#F1F5FF" font-family="Arial, sans-serif" font-weight="700" font-size="22">SCANNING...</text>
+    <text x="92" y="414" fill="#7FDBFF" font-family="Arial, sans-serif" font-weight="600" font-size="18">41%</text>
+  </g>
+  <text x="1452" y="286" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="20">Secure and</text>
+  <text x="1452" y="314" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="20">Reliable</text>
+  <text x="1452" y="406" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="20">Advanced</text>
+  <text x="1452" y="434" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="20">AI Models</text>
+  <text x="1452" y="526" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="20">Fast and</text>
+  <text x="1452" y="554" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="20">Efficient</text>
+  <text x="1452" y="646" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="20">Data Privacy</text>
+  <text x="1452" y="674" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="20">Protected</text>
+  <rect x="42" y="742" width="388" height="86" rx="18" fill="#0D1D39" stroke="#1E5AAE"/>
+  <text x="132" y="788" fill="#3EB0FF" font-family="Arial, sans-serif" font-weight="700" font-size="24">Early Detection Can Save Lives</text>
+  <text x="132" y="820" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="500" font-size="18">Empowering doctors. Protecting lives.</text>
+  <rect x="776" y="776" width="720" height="56" rx="20" fill="#0B1830" stroke="#143D75"/>
+  <text x="848" y="812" fill="#EAF2FF" font-family="Arial, sans-serif" font-weight="700" font-size="22">Trusted by Healthcare Professionals</text>
+  <text x="1218" y="812" fill="#3EB0FF" font-family="Arial, sans-serif" font-weight="700" font-size="22">Built for Accuracy. Designed for Care.</text>
+</svg>
